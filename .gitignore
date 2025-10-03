@@ -1,0 +1,588 @@
+# ===============================================
+# BoneWatch AI - Comprehensive .gitignore
+# ===============================================
+
+# ===============================================
+# Python Backend
+# ===============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+#   For a library or package, you might want to ignore these files since the code is
+#   intended to run in multiple environments; otherwise, check them in:
+.python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+Pipfile.lock
+
+# poetry
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+poetry.lock
+
+# pdm
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+pdm.lock
+#   pdm stores project-wide configurations in .pdm.toml, but it is recommended to not include it
+#   in version control.
+#   https://pdm.fming.dev/#use-with-ide
+.pdm.toml
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ===============================================
+# AI Models & Data
+# ===============================================
+
+# HuggingFace model cache
+.cache/
+**/huggingface/
+**/transformers_cache/
+
+# PyTorch model files
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# TensorFlow model files
+*.pb
+*.tflite
+saved_model/
+checkpoints/
+
+# Model weights and artifacts
+models/
+model_cache/
+weights/
+artifacts/
+*.pkl
+*.joblib
+
+# Training data and datasets
+data/
+datasets/
+training_data/
+validation_data/
+test_data/
+*.csv
+*.json
+*.xml
+*.h5
+*.hdf5
+
+# Medical images (DICOM, X-rays, etc.)
+*.dcm
+*.dicom
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.tif
+*.bmp
+*.gif
+*.webp
+# Exception: Keep sample/demo images
+!sample_images/
+!demo_images/
+!assets/images/
+
+# Logs and outputs
+logs/
+outputs/
+results/
+runs/
+tensorboard_logs/
+wandb/
+*.log
+*.out
+*.err
+
+# ===============================================
+# Frontend (React/Vite/Node.js)
+# ===============================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+*.local
+
+# Environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor directories and files
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output/
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.parcel-cache/
+
+# Next.js build output
+.next/
+out/
+
+# Nuxt.js build / generate output
+.nuxt/
+
+# Gatsby files
+.cache/
+public/
+
+# Vuepress build output
+.vuepress/dist/
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test/
+
+# yarn v2
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ===============================================
+# Database & Storage
+# ===============================================
+
+# SQLite databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Database backups and dumps
+*.sql
+*.dump
+*.backup
+
+# IndexedDB (browser storage)
+*.idb
+
+# ===============================================
+# Development & IDEs
+# ===============================================
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list/
+tramp
+.\#*
+
+# ===============================================
+# System Files
+# ===============================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===============================================
+# Medical & HIPAA Compliance
+# ===============================================
+
+# Patient data and PHI (Protected Health Information)
+patient_data/
+phi/
+medical_records/
+case_studies/
+real_xrays/
+clinical_data/
+
+# Anonymized data markers (be extra careful)
+*_anonymized.*
+*_deidentified.*
+*_phi_removed.*
+
+# Audit logs and compliance
+audit_logs/
+compliance_reports/
+access_logs/
+
+# ===============================================
+# Docker & Containerization
+# ===============================================
+
+# Docker files (if added)
+.dockerignore
+docker-compose.override.yml
+.docker/
+
+# ===============================================
+# Temporary & Cache Files
+# ===============================================
+
+# General temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# Cache directories
+.cache/
+cache/
+.tmp/
+
+# Lock files
+*.lock
+yarn.lock
+package-lock.json
+# Note: You might want to commit package-lock.json for reproducible builds
+
+# ===============================================
+# Documentation & Reports
+# ===============================================
+
+# Generated documentation
+docs/build/
+docs/_build/
+site/
+
+# LaTeX intermediate files (if generating papers)
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+
+# ===============================================
+# Configuration & Secrets
+# ===============================================
+
+# Configuration files with secrets
+config.json
+secrets.json
+credentials.json
+.secrets
+api_keys.txt
+
+# Local configuration
+local_config.py
+local_settings.py
+.local
+
+# ===============================================
+# Testing & Quality Assurance
+# ===============================================
+
+# Test outputs
+test_results/
+test_outputs/
+screenshots/
+test_reports/
+
+# Performance profiling
+*.prof
+*.profile
+
+# ===============================================
+# Custom BoneWatch Specific
+# ===============================================
+
+# Medical analysis outputs
+analysis_results/
+generated_reports/
+heatmaps/
+attention_maps/
+
+# User uploads (for development)
+uploads/
+user_images/
+
+# Backup directories
+backups/
+backup_*/
+
+# Development datasets
+dev_data/
+sample_data/
+
+# Custom model exports
+exported_models/
+optimized_models/
+
+# Benchmark results
+benchmarks/
+performance_tests/
+
+# ===============================================
+# End of .gitignore
+# ===============================================

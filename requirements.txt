@@ -1,0 +1,42 @@
+# ===============================================
+# BoneWatch AI - Medical Analysis Dependencies
+# ===============================================
+
+# Core Flask Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+gunicorn==21.2.0
+
+# Medical AI & Machine Learning
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+timm>=1.0.0
+
+# Medical Image Processing
+opencv-python==4.9.0.80
+Pillow==10.0.0
+scikit-image>=0.21.0
+numpy==1.26.4
+
+# Medical Attention Heatmaps (Captum for GradCAM)
+captum>=0.6.0
+
+# HuggingFace Model Hub Integration
+huggingface-hub>=0.16.0
+datasets>=2.14.0
+
+# Scientific Computing
+scipy>=1.11.0
+matplotlib>=3.7.0
+
+# Medical Data Handling
+pydicom>=2.4.0  # For DICOM medical images
+
+# Development & Debugging
+requests>=2.31.0
+tqdm>=4.65.0
+
+# Optional: GPU Acceleration (uncomment if using CUDA)
+# torch>=2.0.0+cu118 --index-url https://download.pytorch.org/whl/cu118
+# torchvision>=0.15.0+cu118 --index-url https://download.pytorch.org/whl/cu118

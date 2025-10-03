@@ -1,0 +1,44 @@
+# BoneWatch Backend
+# Virtual environment
+venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+
+# Model files (actual models are large)
+*.h5
+*.pb
+*.ckpt
+*.weights
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flask
+instance/
+.webassets-cache
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+*.cover
